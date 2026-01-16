@@ -19,14 +19,14 @@ export default function Home() {
       <Navbar />
       <WaveBackground />
 
-      <div className="relative z-10 w-[90%] max-w-[900px] text-center pointer-events-none flex flex-col items-center px-4 pt-24">
+      <div className="relative z-10 w-full max-w-[900px] text-center pointer-events-none flex flex-col items-center px-4 sm:px-6 pt-20 sm:pt-24 md:pt-28">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-          className="mb-8"
+          className="mb-6 sm:mb-8"
         >
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-teal-500/30 bg-teal-500/10 backdrop-blur-md text-teal-300 text-sm font-medium">
+          <span className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full border border-teal-500/30 bg-teal-500/10 backdrop-blur-md text-teal-300 text-xs sm:text-sm font-medium">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
@@ -39,7 +39,7 @@ export default function Home() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.4, ease: "easeOut" }}
-          className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-[5rem] font-bold leading-[1.05] tracking-tight mb-8 text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-slate-400 drop-shadow-2xl"
+          className="font-display text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5rem] font-bold leading-[1.1] sm:leading-[1.05] tracking-tight mb-6 sm:mb-8 text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-slate-400 drop-shadow-2xl"
         >
           Automate Your Socials.
           <br />
@@ -50,7 +50,7 @@ export default function Home() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.6, ease: "easeOut" }}
-          className="text-lg sm:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed"
+          className="text-base sm:text-lg md:text-xl text-slate-400 mb-8 sm:mb-10 max-w-2xl mx-auto leading-relaxed px-2"
         >
           Stop missing DMs and brand opportunities. Flowdm.ai handles the heavy
           lifting so you can focus on creating content that matters.
@@ -60,14 +60,14 @@ export default function Home() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.8, ease: "easeOut" }}
-          className="flex flex-col sm:flex-row gap-4 items-center justify-center w-full pointer-events-auto"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center justify-center w-full pointer-events-auto px-4"
         >
           <a
             href="#"
-            className="group relative px-8 py-4 rounded-full bg-teal-400 text-slate-950 font-bold text-lg transition-all duration-300 hover:bg-teal-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(45,212,191,0.5)] active:scale-95 overflow-hidden"
+            className="group relative w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-teal-400 text-slate-950 font-bold text-base sm:text-lg transition-all duration-300 hover:bg-teal-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(45,212,191,0.5)] active:scale-95 overflow-hidden"
           >
             <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
-            <span className="relative flex items-center gap-2">
+            <span className="relative flex items-center justify-center gap-2">
               Get Started
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </span>
@@ -75,9 +75,9 @@ export default function Home() {
 
           <a
             href="#"
-            className="group relative px-8 py-4 rounded-full border border-slate-700 bg-slate-900/40 backdrop-blur-sm text-white font-semibold text-lg transition-all duration-300 hover:bg-white/10 hover:border-slate-500 active:scale-95"
+            className="group relative w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-slate-700 bg-slate-900/40 backdrop-blur-sm text-white font-semibold text-base sm:text-lg transition-all duration-300 hover:bg-white/10 hover:border-slate-500 active:scale-95"
           >
-            <span className="flex items-center gap-2">
+            <span className="flex items-center justify-center gap-2">
               <Calendar className="w-5 h-5 text-teal-400" />
               Book a Call
             </span>
@@ -88,17 +88,17 @@ export default function Home() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1, ease: "easeOut" }}
-          className="mt-16 pt-8 border-t border-white/5 w-full max-w-lg mx-auto"
+          className="mt-12 sm:mt-16 pt-6 sm:pt-8 border-t border-white/5 w-full max-w-lg mx-auto px-4"
         >
-          <p className="text-xs text-slate-500 uppercase tracking-widest mb-4">
+          <p className="text-[10px] sm:text-xs text-slate-500 uppercase tracking-widest mb-3 sm:mb-4">
             Trusted by creators from
           </p>
-          <div className="flex justify-between items-center opacity-40 grayscale hover:grayscale-0 hover:opacity-60 transition-all duration-500">
+          <div className="flex justify-between items-center opacity-40 grayscale hover:grayscale-0 hover:opacity-60 transition-all duration-500 gap-2 sm:gap-4">
             {socialIcons.map((icon) => (
               <svg
                 key={icon.name}
                 viewBox="0 0 24 24"
-                className="w-6 h-6 fill-current"
+                className="w-5 h-5 sm:w-6 sm:h-6 fill-current"
                 aria-label={icon.name}
               >
                 <path d={icon.path} />
