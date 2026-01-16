@@ -26,10 +26,11 @@ export function Navbar() {
           }}
         >
         <div className="flex items-center flex-shrink-0">
-          <span className="text-lg font-semibold whitespace-nowrap">
-            <span className="text-[#00d9ff]">Auto</span>
-            <span className="text-white">mize</span>
-          </span>
+          <img 
+            src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/2bc0ceae-89d7-4900-90a7-1754c006e5f8/flowdm.ai-3-1768598496201.png?width=8000&height=8000&resize=contain" 
+            alt="Flowdm.ai" 
+            className="h-8 w-auto object-contain"
+          />
         </div>
 
         <div className="hidden md:flex gap-8 items-center">
