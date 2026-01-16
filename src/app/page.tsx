@@ -19,7 +19,7 @@ export default function Home() {
       <Navbar />
       <WaveBackground />
 
-      <div className="relative z-10 w-[90%] max-w-[900px] text-center pointer-events-none flex flex-col items-center px-4">
+      <div className="relative z-10 w-[90%] max-w-[900px] text-center pointer-events-none flex flex-col items-center px-4 pt-24">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
