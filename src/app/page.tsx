@@ -1,6 +1,7 @@
 "use client";
 
 import { WaveBackground } from "@/components/WaveBackground";
+import { Navbar } from "@/components/Navbar";
 import { ArrowRight, Calendar } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -15,6 +16,7 @@ const socialIcons = [
 export default function Home() {
   return (
     <div className="relative min-h-screen w-full bg-[#020617] text-white flex items-center justify-center overflow-hidden">
+      <Navbar />
       <WaveBackground />
 
       <div className="relative z-10 w-[90%] max-w-[900px] text-center pointer-events-none flex flex-col items-center px-4">
