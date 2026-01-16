@@ -109,6 +109,7 @@ export default function Home() {
       </div>
 
       <div className="absolute inset-0 z-[1] pointer-events-none bg-[radial-gradient(circle_at_center,transparent_0%,rgba(2,6,23,0.4)_50%,#020617_100%)]"></div>
+      <div className="absolute inset-0 z-[2] pointer-events-none bg-gradient-to-b from-transparent via-transparent to-[#020617] via-65% to-95%"></div>
     </div>
   );
 }
