@@ -18,25 +18,25 @@ export function Navbar() {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 w-full pt-4 md:pt-8 pb-4 flex justify-center px-4">
-      <div
-        className="flex items-center justify-between w-full max-w-[998.52px]"
-        style={{
-          height: "54px",
-          padding: "17px 20px 18px 20px",
-          borderRadius: "40px",
-          background: "rgba(0, 0, 0, 0.60)",
-          backdropFilter: "blur(5px)",
-          border: "1px solid rgba(102, 102, 102, 0.35)",
-          gap: "20px",
-        }}
-      >
-        <div className="flex items-center flex-shrink-0">
-          <img 
-            src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/2bc0ceae-89d7-4900-90a7-1754c006e5f8/flowdm.ai-3-1768598496201.png?width=8000&height=8000&resize=contain" 
-            alt="Flowdm.ai" 
-            className="h-6 sm:h-8 w-auto object-contain"
-          />
-        </div>
+        <div
+          className="flex items-center justify-between w-full max-w-[998.52px]"
+          style={{
+            height: "54px",
+            padding: "0 20px",
+            borderRadius: "40px",
+            background: "rgba(0, 0, 0, 0.60)",
+            backdropFilter: "blur(5px)",
+            border: "1px solid rgba(102, 102, 102, 0.35)",
+            gap: "20px",
+          }}
+        >
+          <div className="flex items-center flex-shrink-0">
+            <img 
+              src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/2bc0ceae-89d7-4900-90a7-1754c006e5f8/flowdm.ai-3-1768598496201.png?width=8000&height=8000&resize=contain" 
+              alt="Flowdm.ai" 
+              className="h-8 sm:h-10 w-auto object-contain"
+            />
+          </div>
 
         <div className="hidden lg:flex gap-6 xl:gap-8 items-center">
           {navLinks.map((link) => (
